@@ -1,0 +1,7 @@
+#include "../Source/Student/Project_1/Trees/BallTrajectory.bht"
+#include "../Source/Student/Project_1/Trees/Example.bht"
+#include "../Source/Student/Project_1/Trees/FanCelebration.bht"
+#include "../Source/Student/Project_1/Trees/Idle.bht"
+#include "../Source/Student/Project_1/Trees/Mascot.bht"
+#include "../Source/Student/Project_1/Trees/Shooter.bht"
+#include "../Source/Student/Project_1/Trees/Static.bht"

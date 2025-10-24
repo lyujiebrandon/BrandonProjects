@@ -1,0 +1,45 @@
+REGISTER_CONTROLFLOW(C_ParallelSequencer, "C_ParallelSequencer")
+REGISTER_CONTROLFLOW(C_RandomSelector, "C_RandomSelector")
+REGISTER_CONTROLFLOW(C_Selector, "C_Selector")
+REGISTER_CONTROLFLOW(C_Sequencer, "C_Sequencer")
+
+REGISTER_DECORATOR(D_Delay, "D_Delay")
+REGISTER_DECORATOR(D_InvertedRepeater, "D_InvertedRepeater")
+REGISTER_DECORATOR(D_RepeatFourTimes, "D_RepeatFourTimes")
+
+REGISTER_DECORATOR(D_WaitForShotResult, "D_WaitForShotResult")
+REGISTER_DECORATOR(D_RepeatTwoTimes, "D_RepeatTwoTimes")
+REGISTER_DECORATOR(D_MouseTriggerOnce, "D_MouseTriggerOnce")
+
+
+REGISTER_LEAF(L_CheckMouseClick, "L_CheckMouseClick")
+REGISTER_LEAF(L_Idle, "L_Idle")
+REGISTER_LEAF(L_MoveToFurthestAgent, "L_MoveToFurthestAgent")
+REGISTER_LEAF(L_MoveToMouseClick, "L_MoveToMouseClick")
+REGISTER_LEAF(L_MoveToRandomPosition, "L_MoveToRandomPosition")
+REGISTER_LEAF(L_PlaySound, "L_PlaySound")
+
+REGISTER_LEAF(L_IsAtShootingPosition, "L_IsAtShootingPosition")
+REGISTER_LEAF(L_CheckTimeRemaining, "L_CheckTimeRemaining")
+REGISTER_LEAF(L_LookAtHoop, "L_LookAtHoop")
+REGISTER_LEAF(L_AimedShot, "L_AimedShot")
+REGISTER_LEAF(L_CelebrationSequence, "L_CelebrationSequence")
+
+REGISTER_LEAF(L_CheckShotTriggered, "L_CheckShotTriggered")
+REGISTER_LEAF(L_StartTrajectory, "L_StartTrajectory")
+REGISTER_LEAF(L_UpdateTrajectory, "L_UpdateTrajectory")
+REGISTER_LEAF(L_CompleteLanding, "L_CompleteLanding")
+
+REGISTER_LEAF(L_PlaySwish, "L_PlaySwish")
+REGISTER_LEAF(L_PlayCountdown, "L_PlayCountdown")
+REGISTER_LEAF(L_PlayAnnouncer, "L_PlayAnnouncer")
+REGISTER_LEAF(L_PlayCrowdCheering, "L_PlayCrowdCheering")
+
+REGISTER_LEAF(L_FanCelebration, "L_FanCelebration")
+REGISTER_LEAF(L_CheckShotMade, "L_CheckShotMade")
+
+REGISTER_LEAF(L_DoBackflip, "L_DoBackflip")
+REGISTER_LEAF(L_RunUpCourt, "L_RunUpCourt")
+REGISTER_LEAF(L_RunDownCourt, "L_RunDownCourt")
+REGISTER_LEAF(L_SpinOnFloor, "L_SpinOnFloor")
+REGISTER_LEAF(L_ReturnToStart, "L_ReturnToStart")
